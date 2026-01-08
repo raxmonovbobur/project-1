@@ -1,0 +1,84 @@
+body {
+  background-color: #fff;
+  color: #333;
+  margin: 0;
+  padding: 40px;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.right {
+  width: 300px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.box {
+  border-radius: 6px;
+  padding: 20px;
+  max-width: 600px;
+}
+
+.card {
+  margin-bottom: 15px;
+  font-size: 16px;
+  color: #444;
+}
+
+.fff strong {
+  color: #ff4d4d;
+}
+
+.html {
+  font-size: 14px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.tuxum {
+  border: 1px solid #eee;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.tuxum .time {
+  font-weight: bold;
+  color: #e63946;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+.tuxum .price {
+  color: #000;
+  font-size: 14px;
+  margin: 15px 0;
+}
+
+.tuxum a {
+  color: #e63946;
+  text-decoration: none;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tuxum button {
+  width: 100%;
+  padding: 12px;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  background-color: #ff3f3a;
+}
